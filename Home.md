@@ -6,16 +6,18 @@
 * [ Md. Mashrur Alam - 1807001](https://github.com/Mahin7773)
 * [ Mahmudul Hasan - 1807017](https://github.com/mimigician)
 
-#  Project Part 1 Deliverables 
+#  Project Parts
+
+* ### [Project Problem Description]
 
 * ### [Work Distribuition](https://github.com/CSE-3120-Lab/BPMonitor/wiki/Work-Distribution)
 
 * ### [ User Interface Mockup](https://github.com/CSE-3120-Lab/BPMonitor/wiki/User-Inerface-Mockup)
 
-* ### [ Story-board sequence]([https://github.com/SoftwareEngineeringLabProject/CardiacRecorder/wiki/Storyboard_Sequence](https://l.messenger.com/l.php?u=https%3A%2F%2Fgithub.com%2FSoftwareEngineeringLabProject%2FCardiacRecorder%2Fwiki%2FStoryboard_Sequence&h=AT3enkyVeP-1kMtiNlvDg0o3Jdm3D9s0-95fG53GeLZQEymzD-b6jlasWgeX5qw7G8tzxfsOPruUHvkrYK7XS0UiCEYATUtkYlNaHfmWU5FqWwcLRZff0jY0Hq5racal-gxPpQ))
+* ### [ Story-board sequence](https://github.com/CSE-3120-Lab/BPMonitor/wiki/Story-Board-Sequence)
 
-* ### [ UML diagram]([https://github.com/SoftwareEngineeringLabProject/CardiacRecorder/wiki/UML-diagram](https://l.messenger.com/l.php?u=https%3A%2F%2Fgithub.com%2FSoftwareEngineeringLabProject%2FCardiacRecorder%2Fwiki%2FUML-diagram&h=AT3enkyVeP-1kMtiNlvDg0o3Jdm3D9s0-95fG53GeLZQEymzD-b6jlasWgeX5qw7G8tzxfsOPruUHvkrYK7XS0UiCEYATUtkYlNaHfmWU5FqWwcLRZff0jY0Hq5racal-gxPpQ))
+* ### [ UML diagram](https://github.com/CSE-3120-Lab/BPMonitor/wiki/UML-Diagram)
 
 * ### [ Project Backlog](https://github.com/CSE-3120-Lab/BPMonitor/projects/1)
 
-* ### [Story-board sequenceNew](https://github.com/SoftwareEngineeringLabProject/CardiacRecorder/wiki/Storyboard_SequenceNew)
+* ### [Java Docs]
