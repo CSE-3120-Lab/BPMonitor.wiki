@@ -4,6 +4,7 @@
 * Contributed to the app
 * Worked with SQLite database data store, data update, data delete in history page
 * Contributed to the UI Test
+* Created UML diagram
 
 
 ## Rakib
