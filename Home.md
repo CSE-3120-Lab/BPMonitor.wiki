@@ -8,7 +8,7 @@
 
 #  Project Part 1 Deliverables 
 
-* ### [Work Distribuition]([https://github.com/SoftwareEngineeringLabProject/CardiacRecorder/wiki/Work-Distribution](https://l.messenger.com/l.php?u=https%3A%2F%2Fgithub.com%2FSoftwareEngineeringLabProject%2FCardiacRecorder%2Fwiki%2FWork-Distribution&h=AT3enkyVeP-1kMtiNlvDg0o3Jdm3D9s0-95fG53GeLZQEymzD-b6jlasWgeX5qw7G8tzxfsOPruUHvkrYK7XS0UiCEYATUtkYlNaHfmWU5FqWwcLRZff0jY0Hq5racal-gxPpQ))
+* ### [Work Distribuition](https://github.com/CSE-3120-Lab/BPMonitor/wiki/Work-Distribution)
 
 * ### [ User Interface Mockup]([https://github.com/SoftwareEngineeringLabProject/CardiacRecorder/wiki/User-Interface-Mockup](https://l.messenger.com/l.php?u=https%3A%2F%2Fgithub.com%2FSoftwareEngineeringLabProject%2FCardiacRecorder%2Fwiki%2FUser-Interface-Mockup&h=AT3enkyVeP-1kMtiNlvDg0o3Jdm3D9s0-95fG53GeLZQEymzD-b6jlasWgeX5qw7G8tzxfsOPruUHvkrYK7XS0UiCEYATUtkYlNaHfmWU5FqWwcLRZff0jY0Hq5racal-gxPpQ))
 
