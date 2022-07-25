@@ -16,10 +16,6 @@
 
 * ### [ UML diagram]([https://github.com/SoftwareEngineeringLabProject/CardiacRecorder/wiki/UML-diagram](https://l.messenger.com/l.php?u=https%3A%2F%2Fgithub.com%2FSoftwareEngineeringLabProject%2FCardiacRecorder%2Fwiki%2FUML-diagram&h=AT3enkyVeP-1kMtiNlvDg0o3Jdm3D9s0-95fG53GeLZQEymzD-b6jlasWgeX5qw7G8tzxfsOPruUHvkrYK7XS0UiCEYATUtkYlNaHfmWU5FqWwcLRZff0jY0Hq5racal-gxPpQ))
 
-# Project Part 2 Deliverables 
-
-* ### [ Work Distribution](https://github.com/SoftwareEngineeringLabProject/CardiacRecorder/wiki/Work-Distribution-Part2)
-
-* ### [ Project Backlog](https://github.com/orgs/SoftwareEngineeringLabProject/projects/4)
+* ### [ Project Backlog](https://github.com/CSE-3120-Lab/BPMonitor/projects/1)
 
 * ### [Story-board sequenceNew](https://github.com/SoftwareEngineeringLabProject/CardiacRecorder/wiki/Storyboard_SequenceNew)
