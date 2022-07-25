@@ -1,14 +1,12 @@
 ### Welcome to the wiki!!!
 
-### [ Project Problem Description](https://github.com/SoftwareEngineeringLabProject/CardiacRecorder/wiki/Project-Problem-Description)
+### [ Project Problem Description](https://github.com/CSE-3120-Lab/BPMonitor/wiki/Project-Problem-Description)
 
 ## Team Members
 * [ Md. Mashrur Alam - 1807001](https://github.com/Mahin7773)
 * [ Mahmudul Hasan - 1807017](https://github.com/mimigician)
 
 #  Project Parts
-
-* ### [Project Problem Description]
 
 * ### [Work Distribuition](https://github.com/CSE-3120-Lab/BPMonitor/wiki/Work-Distribution)
 
