@@ -1,4 +1,4 @@
-## Mahin
+## Mahin-1807001
 * Created UI Designs
 
 * Contributed to the app
@@ -7,7 +7,7 @@
 * Created UML diagram
 
 
-## Rakib
+## Rakib-1807017
 * Created a To-do list
 
 * Contributed to the User Interface Mockup(Figma)
