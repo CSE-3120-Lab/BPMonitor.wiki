@@ -18,4 +18,4 @@
 
 * ### [ Project Backlog](https://github.com/CSE-3120-Lab/BPMonitor/projects/1)
 
-* ### [Java Docs]
+* ### [Java Docs](https://mimigician.github.io/)
