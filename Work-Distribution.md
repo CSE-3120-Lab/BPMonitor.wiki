@@ -14,4 +14,5 @@
 * Contributed to the Unit Test
 * Worked on README.md file
 * Created InputActivity.java
+* Contributed to Integration Test
 * Contributed to the Java Doc
