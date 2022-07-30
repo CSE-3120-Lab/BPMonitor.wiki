@@ -19,3 +19,8 @@
 * ### [ Project Backlog](https://github.com/CSE-3120-Lab/BPMonitor/projects/1)
 
 * ### [Java Docs](https://mimigician.github.io/)
+
+* ### [App demonstration video](https://youtu.be/PNXk1QxB_bE)
+
+* ### [UI, Unit test & Continuous Integration Video](https://youtu.be/82HjPtnQEao)
+
